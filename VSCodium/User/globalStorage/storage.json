@@ -1,0 +1,87 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "9963af21116dcfa07c195c5e63d62341ce81185881304f189e432d4f1e27a7c1",
+    "telemetry.devDeviceId": "19812c3c-2fa1-4c65-85e7-89dbf7ccafaf",
+    "backupWorkspaces": {
+        "workspaces": [
+            {
+                "id": "84f55a336547ec0f4ab2a4bb345eb193",
+                "configURIPath": "file:///home/aati/.config/VSCodium/Workspaces/1768736680667/workspace.json"
+            }
+        ],
+        "folders": [],
+        "emptyWindows": [
+            {
+                "backupFolder": "1768860842211"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/aati/.config": "__default__profile__",
+            "file:///home/aati/.config/VSCodium/Workspaces/1768736680667/workspace.json": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#16191d",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#16191d",
+            "editorBackground": "#16191d",
+            "titleBarBackground": "#16191d",
+            "activityBarBackground": "#16191d",
+            "sideBarBackground": "#16191d",
+            "sideBarBorder": "#37393d",
+            "statusBarBackground": "#16191d",
+            "statusBarNoFolderBackground": "#1e2227"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "workspaceIdentifier": {
+                "id": "84f55a336547ec0f4ab2a4bb345eb193",
+                "configURIPath": "file:///home/aati/.config/VSCodium/Workspaces/1768736680667/workspace.json"
+            },
+            "backupPath": "/home/aati/.config/VSCodium/Backups/84f55a336547ec0f4ab2a4bb345eb193",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 1366,
+                "height": 768
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "d52dcdb93fcb10b6253389892cc8cf58": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "84f55a336547ec0f4ab2a4bb345eb193": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

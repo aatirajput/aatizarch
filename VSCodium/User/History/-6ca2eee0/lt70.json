@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "/home/aati/git/another-one/hypr"
+		},
+		{
+			"path": "../../../hypr"
+		},
+		{
+			"path": "../../../waybar"
+		}
+	],
+	"settings": {}
+}
